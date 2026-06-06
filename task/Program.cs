@@ -21,7 +21,7 @@ namespace Warehouse
     {
         public int Id { get; set; }
         public string Name { get; set; }
-        public int StoreId { get; set; } = 0; // к какому складу привязан
+        public int StoreId { get; set; } = 0;
     }
 
     class Program
